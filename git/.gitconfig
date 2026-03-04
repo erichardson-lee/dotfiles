@@ -1,0 +1,11 @@
+[user]
+	name = Edward Richardson-Lee
+	email = 77331675+erichardson-lee@users.noreply.github.com
+[push]
+	autoSetupRemote = true
+[credential "https://gitlab.leedsleads.uk"]
+	provider = generic
+[alias]
+	dostuff = !"echo doing stuff && git add -A && git commit -m 'stuff' && git push"
+[core]
+	symlinks = true
